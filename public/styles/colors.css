@@ -1,0 +1,38 @@
+:root {
+    --main-dark-100: #6e5233;
+    --main-dark-90: #c09d79;
+    --main-dark-80: #cba884;
+    --main-dark-70: #d7b38e;
+    --main-dark-60: #e2be99;
+    --main-dark-50: #ebcaa8;
+    --main-dark-40: #f1d7be;
+    --main-dark-30: #f6e4d3;
+    --main-dark-20: #fbf1e9;
+    --main-dark-10: #fffaf5;
+
+    --contrast-10: #a0beef;
+    --contrast-20: #80a4dd;
+    --contrast-30: #7397d2;
+    --contrast-40: #597ebb;
+    --contrast-50: #4a6da7;
+    --contrast-60: #3d5883;
+    --contrast-70: #384f74;
+    --contrast-80: #314565;
+    --contrast-90: #2a3a54;
+    --contrast-100: #233045;
+
+    --font-light: white;
+    --font-dark: black;
+    --filter-white: invert(97%) sepia(100%) saturate(0%) hue-rotate(24deg) brightness(103%) contrast(105%);;
+
+    --gray-10: #fafafa;
+    --gray-20: #f0f0f0;
+    --gray-30: #e9e9e9;
+    --gray-40: #dadada;
+    --gray-50: #bbbbbb;
+    --gray-60: #9b9b9b;
+    --gray-70: #818181;
+    --gray-80: #646464;
+    --gray-90: #4e4e4e;
+    --gray-100: #353535;
+}

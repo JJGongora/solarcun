@@ -1,0 +1,24 @@
+@font-face {
+    font-family: "DarkerGrotesque";
+    src: url('../fonts/DarkerGrotesque.ttf');
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url('../fonts/Montserrat.ttf');
+}
+
+@font-face {
+    font-family: "NotoSans";
+    src: url('../fonts/NotoSans.ttf');
+}
+
+@font-face {
+    font-family: "OpenSans";
+    src: url('../fonts/OpenSans.ttf');
+}
+
+@font-face {
+    font-family: "Outfit";
+    src: url('../fonts/Outfit.ttf');
+}

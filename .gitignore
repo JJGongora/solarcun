@@ -1,0 +1,7 @@
+.env
+*.log
+*.tmp
+*.sh
+SolarCun.service
+
+/node_modules

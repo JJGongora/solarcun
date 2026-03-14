@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolarCun | Soluciones en energía solar</title>
+
+    <% const Today = new Date; %>
+
+    <link rel="stylesheet" type="text/css" href="/styles/main.css?<%= Today %>">
+    <link rel="stylesheet" type="text/css" href="/styles/home.css?<%= Today %>">
+    <link rel="icon" href="favicon.png" type="image/ico">
+
+    <script src="js/main.js" defer></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+
+<body>
+    <div class="FloatButtons">
+        <div class="WhatsApp" onclick="window.location.href='https://wa.me/5215650221817'">
+            <img src="images/icons/WhatsApp.svg">
+        </div>
+        <div class="Facebook" onclick="window.location.href='https://www.facebook.com/people/SolarCun/100082909973552/'" style="margin-top: 10px;">
+            <img src="images/icons/Facebook.svg">
+        </div>
+    </div>
+    <section class="Content">
+        <%- include ('templates/nav.ejs') %>
+
+        <section class="Banners">
+            <section class="FrontPage" style="background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url(images/background-solar-panels-01.webp);">
+                <div class="Message1">
+                    <h1>Libérate de los altos costes de energía</h1>
+                    <p>Soluciones solares personalizadas y eficientes</p>
+                </div>
+            </section>
+    
+            <section class="Banner1">
+                <div class="Left">
+                    <h1>Sobre nosotros</h1>
+                    <p>
+                        SolarCun es una empresa 100% mexicana comprometida con un
+                        futuro más sustentable y económico. Nos especializamos en
+                        la venta e instalación de paneles solares de alta eficiencia,
+                        ayudando a hogares y negocios a reducir sus costos de energía
+                        mientras contribuyen al cuidado del medio ambiente.
+
+                        <br><br>
+                        Nuestro compromiso:
+                    </p>
+                    <ul>
+                        <li>Ofrecer soluciones solares personalizadas que se adapten a tus necesidades y presupuesto.</li>
+                        <li>Utilizar tecnología de vanguardia para garantizar la máxima eficiencia y durabilidad.</li>
+                        <li>Brindar un servicio cercano, honesto y confiable, con la calidez que nos caracteriza como empresa mexicana.</li>
+                    </ul>
+                    <h3>¡Convierte al Sol en tu mejor aliado!</h3>
+                </div>
+
+                <div class="Right">
+                    <div class="ImgContainer" style="background-position: 50%; background-image: url('images/background-solar-panels-03.webp');"></div>
+                </div>
+            </section>
+
+            <section class="Banner2">
+                <div class="ContactForm">
+                    <form id="SolarCunContact">
+                        <input type="text" placeholder="Nombre(s)*">
+                        <input type="text" placeholder="Apellidos*">
+                        <input type="email" placeholder="e-Mail*">
+                        <input type="tel" placeholder="Teléfono*">
+                        <select>
+                            <option value="" selected hidden>Estado*</option>
+                            <option value="">Seleccione un estado</option>
+                            <option value="AG">Aguascalientes</option>
+                            <option value="BC">Baja California</option>
+                            <option value="BS">Baja California Sur</option>
+                            <option value="CM">Campeche</option>
+                            <option value="CS">Chiapas</option>
+                            <option value="CH">Chihuahua</option>
+                            <option value="CO">Coahuila</option>
+                            <option value="CL">Colima</option>
+                            <option value="DG">Durango</option>
+                            <option value="EM">Estado de México</option>
+                            <option value="GT">Guanajuato</option>
+                            <option value="GR">Guerrero</option>
+                            <option value="HG">Hidalgo</option>
+                            <option value="JC">Jalisco</option>
+                            <option value="MC">Michoacán</option>
+                            <option value="MR">Morelos</option>
+                            <option value="NA">Nayarit</option>
+                            <option value="NL">Nuevo León</option>
+                            <option value="OA">Oaxaca</option>
+                            <option value="PU">Puebla</option>
+                            <option value="QT">Querétaro</option>
+                            <option value="QR">Quintana Roo</option>
+                            <option value="SL">San Luis Potosí</option>
+                            <option value="SI">Sinaloa</option>
+                            <option value="SO">Sonora</option>
+                            <option value="TB">Tabasco</option>
+                            <option value="TM">Tamaulipas</option>
+                            <option value="TL">Tlaxcala</option>
+                            <option value="VE">Veracruz</option>
+                            <option value="YU">Yucatán</option>
+                            <option value="ZA">Zacatecas</option>
+                        </select>   
+                        <input type="text" placeholder="Ciudad*">  
+                        <div style="margin: auto;" class="g-recaptcha" data-sitekey="6LeUPw0rAAAAAFMI7Jf40G_yHsyrGAFN5352-I_w"></div>
+                        <div class="Submit" onclick="sendQuote(event)">ENVIAR</div> 
+
+                        <div class="ResponseMessage" id="ResponseMessage" style="--rescolor: #53885a;">
+                            <p>Este es un mensaje de respuesta</p>
+                        </div>                
+                    </form>
+                </div>
+                <div class="Contact">
+                    <h1>Solicita tu cotización</h1>
+                    <p>
+                        ¿Listo para aprovechar la energía solar? Nuestro equipo de expertos está aquí para ayudarte a encontrar la mejor solución para tu hogar o negocio.
+                        <br><br>
+                        📧 Correo: <b>ventas@solarcun.com</b>
+                        <br>
+                        📞 Teléfono: <b>+52 56 5022 1817</b>
+                        <br><br>
+                        O llena nuestro formulario de contacto y nos pondremos en contacto contigo lo antes posible.
+                        <br><br>
+                        ¡Haz el cambio hacia un futuro más sustentable con energía solar! 🌞
+                    </p>
+                </div>
+            </section>
+        </section>
+
+        <%- include ('templates/footer.ejs') %>
+    </section>
+
+    <script>
+        let Message = document.getElementById('ResponseMessage');
+        //let IconMess = Message.children[0];
+        let MessText = Message.children[0];
+        function hideResMessage() {
+            Message.classList.toggle('Active');
+        }
+
+        async function sendQuote(event) {
+            event.preventDefault();
+            var Form = document.getElementById("SolarCunContact");
+            Name = Form[0].value;
+            Lastname = Form[1].value;
+            eMail = Form[2].value;
+            Tel = Form[3].value;
+            State = Form[4].value;
+            City = Form[5].value;
+
+            if (Name == "" || Lastname == "" || eMail == "" || Tel == "" || State == "" || City == "") {
+                alert("Por favor, asegúrese de llenar todos los campos antes de enviar su solicitud.")
+            } else {
+                if (validCaptcha(event) == true) {
+                    try {
+                        const res = await fetch("/api/contact", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({ 
+                                Name, Lastname, eMail, Tel, State, City
+                            })
+                        });
+
+                        const resJson = await res.json();
+                        //console.log(resJson);
+                
+                        if (resJson.success == true) {
+                            Message.style = "--back-mess: #175715;";
+                            Message.classList.toggle('Active');
+                            //IconMess.src = "images/icon_successfull.svg";
+                            Form.reset();
+                        } else {
+                            Message.style = "--back-mess: #821a1a;";
+                            Message.classList.toggle('Active');
+                            //IconMess.src = "images/icon_error.svg";           
+                        }
+
+                        MessText.innerText = resJson.message;
+                        setTimeout(hideResMessage, 8000);
+
+                    } catch (error) {
+                        MessText.innerText = resJson.message;
+                        Message.style = "--back-mess: #821a1a;";
+                        Message.classList.toggle('Active');
+                        setTimeout(hideResMessage, 8000);
+                    }
+                }
+            }
+        }
+
+        function validCaptcha(e) {
+            const Response = grecaptcha.getResponse();
+            if (!Response) {
+                alert("Por favor, resuelva el Captcha para enviar su solicitud.");
+                e.preventDefault(); // Evita que se envíe el formulario
+                return false;
+            }
+            return true;
+        }
+    </script>
+</body>
+
+</html>
